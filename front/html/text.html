@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- 超链接标签: 作用:实现页面的跳转功能
+            href:控制跳转的目标位置     
+            target: _self 在自身页面打开(默认效果也是自身打开) _blank 在空白页面打开
+        -->
+  <a href="hellohtml.html">这是一个超链接标签01 跳转到本地资源</a>
+  <br />
+  <a href="">这是一个超链接标签02 跳转到自身标签</a>
+  <br />
+  <a href="asbc">这是一个超链接标签03 跳转的目标找不到 提示找不到资源</a>
+  <br />
+  <a href="https://www.baidu.com">这是一个超链接标签04</a>
+  <br />
+  <a href="https://www.baidu.com" target="_self">这是一个超链接标签05 自身页面打开</a>
+  <br />
+  <a href="https://www.baidu.com" target="_blank">这是一个超链接标签06 空白页面打开</a>
+  <br />
+  <!-- 可以实现按钮功能 -->
+  <a href="https://www.baidu.com" target="_blank"><img src="image/wallhaven-2yj11y.jpg" width="1000px" /></a>
+
+  <!-- 设置锚点 当一个页面太长的时候,就需要设置锚点,然后可以在一个页面中跳转 -->
+  <a href="hellohtml.html#图片视频音频标签">超链接</a>
+
+
+  <!-- 无序列表 
+    type: 可以设置列表前的图标样式 type="square" 
+    特殊 css: style="list-style:url(image)" 
+  -->
+  <h1>起床后要做的事情</h1>
+  <ul type="square">
+    <li>睁眼</li>
+    <li>起床</li>
+    <li>上厕所</li>
+    <li>写作业</li>
+  </ul>
+  <!-- 有序列表
+    type: 1,a,A,i,I
+    start:设置起始位置
+  -->
+  <h1>学习C++的顺序</h1>
+  <ol type="A" start="3">
+    <li>C</li>
+    <li>C++</li>
+    <li>MYSQL</li>
+    <li>HTML</li>
+    <li>CSS</li>
+  </ol>
+
+  <!-- 表格:4行4列
+      table:表格
+      tr:行
+      td:单元格
+      th;特殊单元格 居中 加粗
+      border:设置边框大小
+      cellspacing:设置单元格和边框之间的空隙
+      align ="center" 设置居中
+      background 设置背景图片
+      bgcolor: 设置背景颜色
+      默认情况下表格是没有边框的,通过属性来增加裱框
+
+  -->
+  <table border="1px" cellspacing="0px" width="400px" bgcolor="darkseagreen">
+    <tr bgcolor="bisque">
+      <th>学号</th>
+      <th>姓名</th>
+      <th>年纪</th>
+      <th>成绩</th>
+    </tr>
+    <tr align="center">
+      <td>01</td>
+      <td>张三</td>
+      <td>20</td>
+      <td rowspan="3">90</td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">02</td>
+      <td>21</td>
+
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>王五</td>
+      <td>25</td>
+
+    </tr>
+  </table>
+
+  <!--  内嵌框架 -->
+  <iframe name = "iframe_my" width="2000px" height="2000px" src="hellohtml.html"></iframe>
+
+</body>
+
+</html>

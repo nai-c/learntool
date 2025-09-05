@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<!-- head 里面放的是页面的配置信息 -->
+
+<head>
+    <!-- title 页面的标题 -->
+    <title>百度一下,你就知道</title>
+    <!-- meta 页面字符编码设置,防止乱码现象 
+        meta 标签 , charset="utf-8"这是属性
+        以键值对的形式给出,告诉浏览器用utf-8解析html文档
+        1. 简写
+        2. 繁写-->
+    <meta charset="utf-8" />
+    <!-- <meta http-equiv="content-type" content="text/html;charset=utf-8" /> -->
+    <!-- 页面刷新效果 -->
+    <!-- <meta http-equiv="refresh" content="3;https://www.baidu.com" /> -->
+    <meta name="author" content="msb;12212" />
+    <!-- 设置页面搜索的关键字 -->
+    <meta name="keywords" content="牛的;牛;不牛" />
+    <!-- 页面描述 -->
+    <meta name="description" content="牛牛牛" />
+    <!--  link标签引入外部资源-->
+    <link rel="shortcut icon" href="https://www.baidu.com/favicon.ico" type="image/x-icon" />
+
+</head>
+
+<!-- body 页面展示的内容  -->
+
+<body>
+    <a href="#文本标签">文本标签</a>
+    <a href="#标题标签">标题标签</a>
+    <a href="#横线标签">横线标签</a>
+    <a href="#段落标签">段落标签</a>
+    <a href="#字体效果标签">字体效果标签</a>
+    <a href="#图片视频音频标签">图片视频音频标签</a>
+
+    <a name="文本标签"></a>
+    <!-- 文本标签 -->
+    <!-- 下面的文字就是普通文本,文本编辑器中的任何效果: 空格,换行 都不影响页面
+        页面实现效果,必须通过标签 -->
+    this is my first html...
+    this is my first html...
+    this is my first html...
+    <a name="标题标签"></a>
+    <!-- 标题标签 
+        h1-h6字号逐渐减小,每个标签独占一行,自带换行效果
+        h7以后都属于无效标签,但是浏览器不会报错,而是以普通文本的形式展现-->
+    <h1>this is a first name</h1>
+    <h2>this is a first name</h2>
+    <h3>this is a first name</h3>
+    <h4>this is a first name</h4>
+    <h5>this is a first name</h5>
+    <h6>this is a first name</h6>
+    <h6>this is a first name</h6>
+    <h7>this is a first name</h7>
+    <h8>this is a first name</h8>
+
+    <a name="横线标签"></a>
+    <!-- 横线标签 
+            width:设置宽度
+            300px :固定宽度
+            30%:页面宽度的百分比,会随着页面宽度的变化而变化
+            align:设置位置 left,center,right  默认不写就是center居中效果
+        -->
+    <hr width="300px" align="center">
+    <hr width="30%" align="center">
+
+    <a name="段落标签"></a>
+    <!-- 段落标签 -->
+    <p>&nbsp;&nbsp;阮富仲&lt;总书记&gt;说，习近平总书记、国家主席是中国人民爱戴的领袖、世界上杰出的领导人，也是越南人民尊重和敬仰的同志和朋友。“相信习近平总书记、国家主席这次访问必将成为推动越中关系更上一层楼的历史里程碑，并为地区和世界的和平与发展作出贡献。”
+    </p>
+    <p>&emsp;阮富仲总书记说，习近平总书记、国家主席是中国人民爱戴的领袖、世界上杰出的领导人，也是越南人民尊重和敬仰的同志和朋友。“相信习近平总书记、国家主席这次访问必将成为推动越中关系更上一层楼的历史里程碑，并为地区和世界的和平与发展作出贡献。”
+    </p>
+    <p>阮富仲总书记说，习近平总书记、国家主席是中国人民爱戴的领袖、世界上杰出的领导人，也是越南人民尊重和敬仰的同志和朋友。“相信习近平总书记、国家主席这次访问必将成为推动越中关系更上一层楼的历史里程碑，并为地区和世界的和平与发展作出贡献。”
+    </p>
+
+    <a name="字体效果标签"></a>
+    <!-- 加粗斜体下划线 -->
+    <b>加粗</b>
+    <i>倾斜</i>
+    <u>下划线</u>
+    <i><b><u>倾斜加粗下划线</u></b></i>
+
+    <!-- 预编译标签: 在页面上显示原样效果 -->
+    <pre>
+            #include<iostream>
+                int main()
+                {
+                    return 0;
+                }
+    </pre>
+
+
+    <!-- 换行 -->
+    阮富仲总书记说，习近平总书记、国家主席是中国人民爱戴的领袖、世界上杰出的领导人，也是越南人民尊重和<br />敬仰的同志和朋友。“相信习近平总书记、国家主席这次访问必将成为推动越中关系更上一层楼的历史里程碑，并为地区和世界的和平与发展作出贡献。
+
+    <!-- 删除线 -->
+    <del>i love you</del>
+
+    <font color="#397655" size="7">建议自己学习</font>
+
+    <a name="图片视频音频标签"></a>
+    <!-- 图片 
+        src: 引入图片的位置
+            引入网络资源    
+            引入本地资源
+        width: 设置宽度
+        height: 设置高度    
+        notice:一般高度和宽度只设置一个即可,另一个按照比例自动缩放
+        title: 鼠标悬浮在图片上的提示语,图片加载失败提示语也是title的内容 如果要更改可以用alt
+    -->
+    <img src="image/wallhaven-2yj11y.jpg" width="1200px" title="这是一个美丽的小姐姐" alt="图片加载失败" /><br />
+
+    <!-- 音频 -->
+    <embed src="music/budong.mp3"></embed><br />
+    <!-- 视频 -->
+    <embed src="vedio/niuniu.mp4" width="1000px" height="1000px"></embed><br />
+
+</body>
+
+</html>
